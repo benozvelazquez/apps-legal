@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termik Privacy Policy</title>
+<style>
+  :root { --bg: #F4F1EA; --text: #16182A; --muted: #5A5D72; --accent: #B5731A; --rule: #DCD8CC; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0E1020; --text: #ECEAF2; --muted: #A2A5BD; --accent: #F2B655; --rule: #262A45; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 32px; line-height: 1.15; margin: 0 0 6px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; padding-top: 20px; border-top: 1px solid var(--rule); }
+  p, li { margin: 0 0 10px; }
+  .date { color: var(--muted); margin-bottom: 24px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Termik Privacy Policy</h1>
+<p class="date">Last updated December 3, 2026</p>
+
+<p>Termik is a paragliding game for iPhone. It has no account, shows no ads in this version and never asks to track you. Everything you fly happens in a game world: Termik doesn't use your real location.</p>
+
+<h2>What stays on your phone</h2>
+<p>Your settings, gear, personal bests, lesson progress and the recordings of your last 25 flights, which you can open in the Files app (On My iPhone, then Termik, then Recordings). Recordings are never uploaded. Deleting the app removes all of this, except two small entries that iOS keeps in its Keychain: how many free flights you've used, and this phone's online key (see below).</p>
+
+<h2>Motion sensor</h2>
+<p>If you steer by tilting the phone, Termik reads the motion sensor. The readings move your pilot and never leave the phone.</p>
+
+<h2>Flying online</h2>
+<p>Online is on unless you turn it off. It shows you other pilots in the air and lets you race and appear in the rankings and the league. There is no account: on first use, our server gives this phone a random key, which the app keeps in the Keychain. With Online on, the app sends:</p>
+<ul>
+  <li>your nickname and wing color, which other pilots see in the rankings and on their screens. Nicknames pass an automatic filter. Please don't use your real name.</li>
+  <li>while you fly, about once a second, your glider's position, speed, heading and bank in the game world, so pilots nearby can see you. The server keeps these only in memory and forgets them after 8 seconds.</li>
+  <li>the results of finished flights and races: site, wing, flight time, distance and height, and for cross-country flights a few route points in the game world. Results stay in the rankings until you delete them.</li>
+  <li>which race lobby you're in. Lobbies exist only in the server's memory.</li>
+</ul>
+
+<h2>Anonymous usage stats</h2>
+<p>Unless you turn them off, Termik sends anonymous usage events to our server:</p>
+<ul>
+  <li>which sites, modes and lessons get flown, and how flights end</li>
+  <li>which settings get changed</li>
+  <li>paywall views, purchases and free flights used</li>
+  <li>which version of a screen you saw, when we test two versions against each other</li>
+  <li>the app and iOS version, and the region and language set on the phone</li>
+</ul>
+<p>These events are tied to a random number the app makes on your phone (the install id). They are not tied to the online key, your Apple ID, the advertising identifier or your location. Our server stores the install id only as a one-way hash and deletes events after 180 days.</p>
+
+<h2>Purchases</h2>
+<p>Termik Pro is bought through Apple, and the app checks your purchases with Apple on the phone. We never see your name or payment details.</p>
+
+<h2>Ads</h2>
+<p>This version of Termik shows no ads and doesn't ask to track you. If that changes in a later version, this page will change first.</p>
+
+<h2>Your choices</h2>
+<p>In the app, tap your pilot name at the top of the home screen to open Pilot profile:</p>
+<ul>
+  <li><strong>Online (league, rankings, other pilots)</strong> turns every online feature off, and the app sends none of the online data above.</li>
+  <li><strong>Send anonymous usage data</strong> turns the usage stats off.</li>
+  <li><strong>Delete the data I sent</strong> removes your results, records and usage stats from our server and starts over with a new online key and install id.</li>
+</ul>
+<p>If you've already deleted the app and want your results removed, write to us with your nickname.</p>
+
+<h2>Who handles the data</h2>
+<p>Our server runs on Render (Frankfurt, Germany) with a MongoDB Atlas database, and requests reach it through Cloudflare's network. The server's logs record only which kind of request came in: no IP addresses and no ids. It keeps your IP address in memory for up to an hour, only to limit how many requests one address can make. Purchases go through Apple. We don't sell any data or share it with advertisers or data brokers.</p>
+
+<h2>Children</h2>
+<p>Termik is not directed at children and asks no one for personal information.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version goes on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:legendcrafter24@gmail.com">legendcrafter24@gmail.com</a></p>
+</main>
+</body>
+</html>
